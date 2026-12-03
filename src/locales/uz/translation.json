@@ -1,0 +1,66 @@
+{
+  "brand": "PinkExpress",
+  "tabs": {
+    "couriers": "Kuryerlar",
+    "orders": "Buyurtmalar"
+  },
+  "common": {
+    "add": "Qo'shish",
+    "edit": "Tahrirlash",
+    "delete": "O'chirish",
+    "save": "Saqlash",
+    "saving": "Saqlanmoqda...",
+    "cancel": "Bekor qilish",
+    "confirm": "Tasdiqlash",
+    "actions": "Amallar",
+    "empty": "Ma'lumot topilmadi",
+    "deleteTitle": "O'chirishni tasdiqlash",
+    "deleteMessage": "Haqiqatan ham ushbu ma'lumotni o'chirmoqchimisiz? Bu amalni ortga qaytarib bo'lmaydi."
+  },
+  "couriers": {
+    "title": "Kuryerlarni boshqarish",
+    "subtitle": "Yetkazib berish jamoasi, aloqa va transport vositalarini boshqaring",
+    "addBtn": "Kuryer qo'shish",
+    "editTitle": "Kuryerni tahrirlash",
+    "addTitle": "Yangi kuryer",
+    "fullname": "To'liq ism",
+    "email": "Email",
+    "phone": "Telefon raqami",
+    "vehicle": "Transport",
+    "empty": "Hozircha kuryerlar yo'q"
+  },
+  "orders": {
+    "title": "Buyurtmalarni boshqarish",
+    "subtitle": "Faol yetkazib berishlar, to'lovlar va biriktirilgan kuryerlarni kuzating",
+    "addBtn": "Buyurtma qo'shish",
+    "editTitle": "Buyurtmani tahrirlash",
+    "addTitle": "Yangi buyurtma",
+    "customerName": "Mijoz ismi",
+    "address": "Yetkazib berish manzili",
+    "price": "Narxi",
+    "status": "Holati",
+    "payment": "To'lov",
+    "courier": "Kuryer",
+    "noCourier": "Biriktirilmagan",
+    "paid": "To'langan",
+    "unpaid": "To'lanmagan",
+    "searchPlaceholder": "Mijoz ismi bo'yicha qidirish...",
+    "filterAll": "Barcha holatlar",
+    "empty": "Hech narsa topilmadi",
+    "statuses": {
+      "pending": "Kutilmoqda",
+      "on_the_way": "Yo'lda",
+      "delivered": "Yetkazildi",
+      "cancelled": "Bekor qilingan"
+    }
+  },
+  "validation": {
+    "required": "Ushbu maydon to'ldirilishi shart",
+    "pricePositive": "Narx 0 dan katta bo'lishi kerak"
+  },
+  "errors": {
+    "badRequest": "Tekshiruv xatosi: kiritilgan ma'lumotlarni tekshiring (400)",
+    "notFound": "Topilmadi (404)",
+    "serverError": "Server yoki tarmoq xatosi. Keyinroq qayta urinib ko'ring."
+  }
+}
